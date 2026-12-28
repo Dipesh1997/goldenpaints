@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Paints — Official Home of Grand Theft Open World</title>
+  <link rel="icon" type="image/jpeg" href="./icon-192.jpg" />
+  <meta name="description" content="Official developer homepage for Golden Paints and Grand Theft Open World (gtasix.openworld.game). 3D open-world action game for Android and Web." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      color: #f8fafc;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(236, 72, 153, 0.28), transparent 44%),
+        radial-gradient(circle at 82% 86%, rgba(14, 165, 233, 0.24), transparent 46%),
+        linear-gradient(160deg, #0b0714 0%, #160c28 52%, #091526 100%);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    header {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #f8fafc;
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: 0.02em;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(244, 114, 182, 0.7);
+    }
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      margin-left: 18px;
+    }
+    nav a:hover { color: #fde047; }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .hero {
+      background: rgba(12, 14, 26, 0.84);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      border-radius: 24px;
+      padding: 36px 32px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+    .hero img {
+      width: 148px;
+      height: 148px;
+      border-radius: 28px;
+      border: 2px solid rgba(244, 114, 182, 0.75);
+      box-shadow: 0 10px 30px rgba(236, 72, 153, 0.35);
+      flex-shrink: 0;
+    }
+    .hero-copy { flex: 1; min-width: 260px; }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 900;
+      line-height: 1.15;
+      background: linear-gradient(90deg, #f9a8d4, #fde047, #7dd3fc);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: #e2e8f0;
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(14, 165, 233, 0.35);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #f8fafc;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 26px;
+    }
+    .card {
+      background: rgba(12, 14, 26, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: #fde047;
+    }
+    .card p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    footer {
+      max-width: 960px;
+      margin: 34px auto 0;
+      padding: 18px 24px 36px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #94a3b8;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    footer a { color: #7dd3fc; text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">
+      <img src="./icon-192.jpg" alt="Golden Paints logo" />
+      <span>Golden Paints</span>
+    </a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="mailto:dipeshedge@gmail.com">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="./icon-192.jpg" alt="Grand Theft Open World App Icon" />
+      <div class="hero-copy">
+        <h1>Grand Theft Open World</h1>
+        <p class="subtitle">
+          Official developer website of <strong>Golden Paints</strong>. Explore a massive 3D open-world city featuring cars, buses, boats, helicopters, flight armor, destructible environments, escalating missions, and police pursuits.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://dipesh1997.github.io/gtaweb/" target="_blank" rel="noopener">Play Web Edition</a>
+          <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>About the App</h2>
+        <p><strong>Grand Theft Open World</strong> (Android package <code>gtasix.openworld.game</code>) is published by <strong>Golden Paints</strong>. Players complete free-roam missions, earn cash, XP, and levels, and unlock optional Google Play Games Services leaderboards and achievements.</p>
+      </article>
+      <article class="card">
+        <h2>Optional Play Games Services</h2>
+        <p>Google Play Games sign-in is strictly optional. Players may play completely offline with local progress, or sign in via Google Play Games Services to save XP to the <em>Total XP</em> leaderboard and unlock achievements (<em>First Mission</em>, <em>Level 5</em>).</p>
+      </article>
+      <article class="card">
+        <h2>Support &amp; Developer Contact</h2>
+        <p>Developer: <strong>Golden Paints</strong> (Dipesh Kataria)<br />Email: <a href="mailto:dipeshedge@gmail.com" style="color:#7dd3fc;">dipeshedge@gmail.com</a><br />Domain: <strong>goldenpaints.shop</strong></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 Golden Paints. All rights reserved.</div>
+    <div>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="mailto:dipeshedge@gmail.com">dipeshedge@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
